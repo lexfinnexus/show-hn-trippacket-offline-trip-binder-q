@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "7a590c7afdbf7dc655cbb6e1b77e58bf4cdf812c223b26a0f1623eefe0052489",
+  "titulo": "Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
+  "slug": "show-hn-trippacket-offline-trip-binder-q",
+  "repo": "https://github.com/lexfinnexus/show-hn-trippacket-offline-trip-binder-q",
+  "fecha": "2026-12-02T14:49:59.913032+00:00",
+  "archivos": {
+    "README.md": "5fa61be73b7cf5f3608894e1d7177cadd0bbe84a8375aa1b64831ffb7071b10d",
+    "INFORME_PRELIMINAR.md": "be9df92a217fd3171669ab7a7fc59d2a606716d66d39991c8bd649da86b7e504",
+    "INFORME_LEGAL.md": "767c00d623be5c5957511d4642a9c6952686432946fb86ea7a3e684cfcf7a9d8",
+    "legal/DECLARACION_DE_ACCESIBILIDAD.md": "cd1b02ef7e4054de870ec36c1de9ad2f544617c8e3c71feb2faaa52772cb9dcb",
+    "legal/GOVERNANCE.md": "9852656cd4b6e28cb3e84a5d32f09f9899b87cc2c5a1389f55a6cd18287ee41f",
+    "legal/POLITICA_DE_PRIVACIDAD.md": "7c5efb2acd2467b7f9ab98bf16e22d15e4c9f3467a59dfaedcd825fd09b5cbb5",
+    "legal/POLITICA_DE_SEGURIDAD.md": "b35da7e9e46464879130f6349c93acb4a271117d40f641416249d7057b91f622",
+    "LICENSE": "c7b551e53cb6cb97fee218ee6af5467bba644401e27054f48187f2ab83be44ec"
+  }
+}
